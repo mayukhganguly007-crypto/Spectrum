@@ -1,0 +1,7 @@
+{
+  "name": "Spectrum AI Marketplace",
+  "description": "A premium reselling platform for cutting-edge AI software and applications, where listing is free for the community members.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
